@@ -1,0 +1,16 @@
+[
+    {
+        "function": "new_block",
+        "options": "minecraft:calcite_slab"
+    },
+    {
+        "function": "carry_properties",
+        "options": {
+            "type": [
+                "\"top\"",
+                "\"bottom\"",
+                "\"double\""
+            ]
+        }
+    }
+]

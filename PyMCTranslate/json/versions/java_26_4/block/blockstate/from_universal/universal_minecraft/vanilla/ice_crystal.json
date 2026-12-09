@@ -1,0 +1,19 @@
+[
+    {
+        "function": "new_block",
+        "options": "minecraft:ice_crystal"
+    },
+    {
+        "function": "carry_properties",
+        "options": {
+            "facing": [
+                "\"north\"",
+                "\"east\"",
+                "\"south\"",
+                "\"west\"",
+                "\"up\"",
+                "\"down\""
+            ]
+        }
+    }
+]

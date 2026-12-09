@@ -1,0 +1,26 @@
+[
+    {
+        "function": "new_block",
+        "options": "universal_minecraft:icicle"
+    },
+    {
+        "function": "carry_properties",
+        "options": {
+            "attached": [
+                "\"true\"",
+                "\"false\""
+            ],
+            "thickness": [
+                "\"tip_merge\"",
+                "\"tip\"",
+                "\"frustum\"",
+                "\"middle\"",
+                "\"base\""
+            ],
+            "vertical_direction": [
+                "\"up\"",
+                "\"down\""
+            ]
+        }
+    }
+]

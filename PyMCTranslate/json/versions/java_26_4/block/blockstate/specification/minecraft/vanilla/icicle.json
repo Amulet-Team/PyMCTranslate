@@ -1,0 +1,24 @@
+{
+    "properties": {
+        "attached": [
+            "\"true\"",
+            "\"false\""
+        ],
+        "thickness": [
+            "\"tip_merge\"",
+            "\"tip\"",
+            "\"frustum\"",
+            "\"middle\"",
+            "\"base\""
+        ],
+        "vertical_direction": [
+            "\"up\"",
+            "\"down\""
+        ]
+    },
+    "defaults": {
+        "attached": "\"false\"",
+        "thickness": "\"tip\"",
+        "vertical_direction": "\"up\""
+    }
+}
