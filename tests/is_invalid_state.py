@@ -348,6 +348,11 @@ def is_invalid_state(
                 "minecraft:white_wool_double_slab",
                 "minecraft:yellow_concrete_double_slab",
                 "minecraft:yellow_wool_double_slab",
+                "minecraft:calcite_double_slab",
+                "minecraft:packed_ice_brick_double_slab",
+                "minecraft:polished_calcite_brick_double_slab",
+                "minecraft:polished_calcite_double_slab",
+                "minecraft:snow_brick_double_slab",
             }:
                 return (
                     input_blockstate.properties.get("top_slot_bit", IntTag()).py_int
