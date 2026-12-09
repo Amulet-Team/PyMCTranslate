@@ -612,6 +612,36 @@
                         "function": "new_block",
                         "options": "minecraft:yellow_wool_slab"
                     }
+                ],
+                "\"calcite\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:calcite_slab"
+                    }
+                ],
+                "\"packed_ice_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:packed_ice_brick_slab"
+                    }
+                ],
+                "\"polished_calcite_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:polished_calcite_brick_slab"
+                    }
+                ],
+                "\"polished_calcite\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:polished_calcite_slab"
+                    }
+                ],
+                "\"snow_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:snow_brick_slab"
+                    }
                 ]
             }
         }

@@ -1,0 +1,13 @@
+[
+    {
+        "function": "new_block",
+        "options": "universal_minecraft:slab"
+    },
+    {
+        "function": "new_properties",
+        "options": {
+            "material": "\"packed_ice_brick\"",
+            "type": "\"double\""
+        }
+    }
+]
