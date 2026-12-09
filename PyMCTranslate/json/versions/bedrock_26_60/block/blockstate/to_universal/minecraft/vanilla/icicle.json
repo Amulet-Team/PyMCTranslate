@@ -1,0 +1,89 @@
+[
+    {
+        "function": "new_block",
+        "options": "universal_minecraft:icicle"
+    },
+    {
+        "function": "map_properties",
+        "options": {
+            "attached_bit": {
+                "0b": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "attached": "\"false\""
+                        }
+                    }
+                ],
+                "1b": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "attached": "\"true\""
+                        }
+                    }
+                ]
+            },
+            "dripstone_thickness": {
+                "\"tip\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "thickness": "\"tip\""
+                        }
+                    }
+                ],
+                "\"frustum\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "thickness": "\"frustum\""
+                        }
+                    }
+                ],
+                "\"middle\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "thickness": "\"middle\""
+                        }
+                    }
+                ],
+                "\"base\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "thickness": "\"base\""
+                        }
+                    }
+                ],
+                "\"merge\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "thickness": "\"tip_merge\""
+                        }
+                    }
+                ]
+            },
+            "hanging": {
+                "0b": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "vertical_direction": "\"up\""
+                        }
+                    }
+                ],
+                "1b": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "vertical_direction": "\"down\""
+                        }
+                    }
+                ]
+            }
+        }
+    }
+]
