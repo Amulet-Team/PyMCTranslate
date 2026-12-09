@@ -19,7 +19,7 @@
                     {
                         "function": "new_properties",
                         "options": {
-                            "distance": "1b"
+                            "bottom": "1b"
                         }
                     }
                 ]
