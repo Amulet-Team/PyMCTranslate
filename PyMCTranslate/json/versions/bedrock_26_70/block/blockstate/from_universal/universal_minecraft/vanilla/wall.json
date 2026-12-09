@@ -198,6 +198,36 @@
                         "function": "new_block",
                         "options": "minecraft:sulfur_wall"
                     }
+                ],
+                "\"calcite\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:calcite_wall"
+                    }
+                ],
+                "\"packed_ice_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:packed_ice_brick_wall"
+                    }
+                ],
+                "\"polished_calcite\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:polished_calcite_wall"
+                    }
+                ],
+                "\"polished_calcite_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:polished_calcite_brick_wall"
+                    }
+                ],
+                "\"snow_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:snow_brick_wall"
+                    }
                 ]
             },
             "north": {
