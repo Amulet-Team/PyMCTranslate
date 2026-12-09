@@ -20,6 +20,24 @@
                     }
                 ]
             },
+            "locked": {
+                "\"false\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "locked": "0b"
+                        }
+                    }
+                ],
+                "\"true\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "locked": "1b"
+                        }
+                    }
+                ]
+            },
             "facing": {
                 "\"south\"": [
                     {

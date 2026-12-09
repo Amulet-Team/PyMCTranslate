@@ -6,6 +6,24 @@
     {
         "function": "map_properties",
         "options": {
+            "bottom": {
+                "\"false\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "bottom": "0b"
+                        }
+                    }
+                ],
+                "\"true\"": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "distance": "1b"
+                        }
+                    }
+                ]
+            },
             "distance": {
                 "\"0\"": [
                     {

@@ -12,6 +12,24 @@
     {
         "function": "map_properties",
         "options": {
+            "locked": {
+                "0b": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "locked": "\"false\""
+                        }
+                    }
+                ],
+                "1b": [
+                    {
+                        "function": "new_properties",
+                        "options": {
+                            "locked": "\"true\""
+                        }
+                    }
+                ]
+            },
             "minecraft:cardinal_direction": {
                 "\"south\"": [
                     {
