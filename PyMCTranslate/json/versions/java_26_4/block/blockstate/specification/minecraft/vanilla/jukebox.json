@@ -1,0 +1,21 @@
+{
+    "properties": {
+        "has_record": [
+            "\"true\"",
+            "\"false\""
+        ],
+        "playlist_mode": [
+            "\"true\"",
+            "\"false\""
+        ]
+    },
+    "defaults": {
+        "has_record": "\"false\"",
+        "playlist_mode": "\"false\""
+    },
+    "snbt": "{}",
+    "nbt_identifier": [
+        "minecraft",
+        "jukebox"
+    ]
+}

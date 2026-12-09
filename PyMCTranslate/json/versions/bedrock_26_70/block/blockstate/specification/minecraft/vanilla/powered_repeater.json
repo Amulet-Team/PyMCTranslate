@@ -1,0 +1,25 @@
+{
+    "properties": {
+        "locked": [
+            "0b",
+            "1b"
+        ],
+        "minecraft:cardinal_direction": [
+            "\"south\"",
+            "\"west\"",
+            "\"north\"",
+            "\"east\""
+        ],
+        "repeater_delay": [
+            "0",
+            "1",
+            "2",
+            "3"
+        ]
+    },
+    "defaults": {
+        "locked": "0b",
+        "minecraft:cardinal_direction": "\"south\"",
+        "repeater_delay": "0"
+    }
+}

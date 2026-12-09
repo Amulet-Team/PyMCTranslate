@@ -15,10 +15,11 @@
         3
     ],
     "version_max": [
-        100,
+        26,
+        4,
         -1
     ],
     "data_version": 5020,
     "data_version_max_known": 5023,
-    "data_version_max": 2147483647
+    "data_version_max": 5023
 }

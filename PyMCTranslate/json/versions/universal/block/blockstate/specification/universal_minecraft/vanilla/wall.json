@@ -32,7 +32,12 @@
             "\"polished_cinnabar\"",
             "\"polished_sulfur\"",
             "\"sulfur_brick\"",
-            "\"sulfur\""
+            "\"sulfur\"",
+            "\"calcite\"",
+            "\"packed_ice_brick\"",
+            "\"polished_calcite\"",
+            "\"polished_calcite_brick\"",
+            "\"snow_brick\""
         ],
         "east": [
             "\"none\"",
