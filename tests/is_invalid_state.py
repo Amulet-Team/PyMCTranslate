@@ -416,7 +416,7 @@ def is_invalid_state(
             if namespaced_name == "minecraft:frosted_ice":
                 return 4 <= input_blockstate.properties["age"].py_int
 
-            if namespaced_name == "minecraft:nether_wart":
+            if namespaced_name in ("minecraft:nether_wart", "minecraft:brittle_ice"):
                 return 4 <= input_blockstate.properties["age"].py_int
 
             if namespaced_name in {
