@@ -97,7 +97,12 @@
             "\"purple_wool\"",
             "\"red_wool\"",
             "\"white_wool\"",
-            "\"yellow_wool\""
+            "\"yellow_wool\"",
+            "\"calcite\"",
+            "\"packed_ice_brick\"",
+            "\"polished_calcite_brick\"",
+            "\"polished_calcite\"",
+            "\"snow_brick\""
         ],
         "facing": [
             "\"north\"",

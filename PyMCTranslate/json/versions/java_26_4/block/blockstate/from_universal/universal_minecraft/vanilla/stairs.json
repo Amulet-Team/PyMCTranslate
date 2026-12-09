@@ -588,6 +588,36 @@
                         "function": "new_block",
                         "options": "minecraft:yellow_wool_stairs"
                     }
+                ],
+                "\"calcite\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:calcite_stairs"
+                    }
+                ],
+                "\"packed_ice_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:packed_ice_brick_stairs"
+                    }
+                ],
+                "\"polished_calcite_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:polished_calcite_brick_stairs"
+                    }
+                ],
+                "\"polished_calcite\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:polished_calcite_stairs"
+                    }
+                ],
+                "\"snow_brick\"": [
+                    {
+                        "function": "new_block",
+                        "options": "minecraft:snow_brick_stairs"
+                    }
                 ]
             }
         }
