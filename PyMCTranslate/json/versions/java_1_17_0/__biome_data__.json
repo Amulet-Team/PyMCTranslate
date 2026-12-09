@@ -259,6 +259,7 @@
         "universal_minecraft:cherry_grove": "minecraft:plains",
         "universal_minecraft:pale_garden": "minecraft:dark_forest",
         "universal_minecraft:sulfur_caves": "minecraft:dripstone_caves",
-        "universal_minecraft:dappled_forest": "minecraft:forest"
+        "universal_minecraft:dappled_forest": "minecraft:forest",
+        "universal_minecraft:ice_caves": "minecraft:dripstone_caves"
     }
 }
